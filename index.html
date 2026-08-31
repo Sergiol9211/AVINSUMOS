@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <!-- =========================================================
+       CONFIGURACIÓN GENERAL
+       ========================================================= -->
+
+  <!-- Permite utilizar tildes, ñ y caracteres especiales -->
+  <meta charset="UTF-8">
+
+  <!-- Adaptación para celulares, tablets y computadores -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título de la tienda -->
+  <title>AV Insumos | Productos Profesionales de Belleza</title>
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+<body>
+
+
+  <!-- =========================================================
+       HEADER / MENÚ PRINCIPAL
+       ========================================================= -->
+
+  <header class="topbar">
+
+
+    <!-- LOGO / NOMBRE DE LA TIENDA -->
+
+    <a class="brand" href="#inicio">
+      AV Insumos
+    </a>
+
+
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav>
+
+      <!-- Ir al catálogo -->
+      <a href="#productos">
+        Productos
+      </a>
+
+      <!-- Ir a información de la tienda -->
+      <a href="#nosotros">
+        Nosotros
+      </a>
+
+    </nav>
+
+
+
+    <!-- CARRITO -->
+
+    <button class="cart-trigger" id="open-cart">
+
+      <!-- Icono -->
+      🛒
+      <!-- Número de productos -->
+      <b id="cart-count">
+        0
+      </b>
+
+    </button>
+
+  </header>
+
+
+
+  <!-- =========================================================
+       CONTENIDO PRINCIPAL
+       ========================================================= -->
+
+  <main id="inicio">
+
+
+    <!-- =======================================================
+         HERO / PRESENTACIÓN PRINCIPAL
+         ======================================================= -->
+
+<section class="hero" id="inicio">
+
+  <div class="hero-copy">
+
+    <p class="eyebrow">
+      INSUMOS PROFESIONALES DE BELLEZA
+    </p>
+
+    <h1>
+      Todo lo que necesitas
+      <br>
+      <em>para realzar tu belleza.</em>
+    </h1>
+
+    <p>
+      Encuentra productos e insumos seleccionados
+      para profesionales de la belleza y el cuidado personal.
+    </p>
+
+    <a class="button primary" href="#productos">
+      Ver productos
+    </a>
+
+  </div>
+
+</section>
+
+
+
+    <!-- =======================================================
+         SECCIÓN DE PRODUCTOS
+         ======================================================= -->
+
+<section class="products-section" id="productos">
+
+  <div class="section-heading">
+
+    <div>
+      <p class="eyebrow">
+        NUESTROS PRODUCTOS
+      </p>
+
+      <h2>
+        Productos para tu trabajo y cuidado personal
+      </h2>
+    </div>
+
+    <p class="muted">
+      Selecciona tus productos favoritos,
+      agrégalos al carrito y realiza tu pedido.
+    </p>
+
+  </div>
+
+  <div class="product-grid" id="product-grid">
+  </div>
+
+</section>
+
+      <!-- =====================================================
+           CONTENEDOR DE PRODUCTOS
+
+           Los productos serán creados mediante JavaScript.
+
+           Aquí aparecerán automáticamente las tarjetas
+           de cada producto.
+           ===================================================== -->
+
+      <div class="product-grid" id="product-grid">
+      </div>
+
+    </section>
+
+
+
+    <!-- =======================================================
+         SECCIÓN NOSOTROS
+         ======================================================= -->
+
+<section class="about" id="nosotros">
+
+  <div>
+
+    <p class="eyebrow">
+      AV INSUMOS
+    </p>
+
+    <h2>
+      Calidad, confianza y atención cercana.
+    </h2>
+
+  </div>
+
+  <p>
+    En AV Insumos seleccionamos productos pensados
+    para profesionales de la belleza, especialistas
+    y personas que buscan productos de calidad para
+    sus procesos de cuidado y belleza.
+  </p>
+
+</section>
+
+
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+
+  <footer>
+
+
+    <!-- NOMBRE / COPYRIGHT -->
+
+    <span>
+      © 2026 AV Insumos
+    </span>
+
+
+
+    <!-- MENSAJE -->
+
+    <span>
+      Insumos profesionales para realzar tu trabajo.
+    </span>
+
+    <!-- =========================================================
+         TÉRMINOS Y CONDICIONES
+         ========================================================= -->
+    
+    <section class="terms-section" id="terminos">
+    
+      <!-- TÍTULO DE LA SECCIÓN -->
+    
+      <p class="eyebrow">
+        INFORMACIÓN IMPORTANTE
+      </p>
+    
+      <h2>
+        Términos y condiciones
+      </h2>
+    
+    
+      <!-- =======================================================
+           PREPARACIÓN Y ENVÍO
+           ======================================================= -->
+    
+      <div class="terms-block">
+    
+        <h3>
+          Preparación y envío
+        </h3>
+    
+        <p>
+          • Todos los pedidos son revisados cuidadosamente antes
+          de ser despachados.
+        </p>
+    
+        <p>
+          • Antes de realizar el envío, enviaremos foto o video
+          del pedido y/o productos para confirmar su estado y
+          verificar que se encuentren en excelentes condiciones.
+        </p>
+    
+        <p>
+          • Una vez confirmado el pedido y aprobado el material
+          enviado, procederemos con el despacho.
+        </p>
+    
+        <p>
+          • También puedes recoger tu pedido directamente en
+          nuestro estudio, previamente coordinado.
+        </p>
+    
+      </div>
+    
+    
+      <!-- =======================================================
+           ENVÍOS
+           ======================================================= -->
+    
+      <div class="terms-block">
+    
+        <h3>
+          Envíos
+        </h3>
+    
+        <p>
+          • Realizamos envíos nacionales.
+        </p>
+    
+        <p>
+          • Los pedidos se despachan en un plazo aproximado de
+          2 a 3 días hábiles, dependiendo de la programación
+          de despachos.
+        </p>
+    
+        <p>
+          • El costo del envío es asumido por el cliente y varía
+          según la ciudad, peso y cantidad del pedido.
+        </p>
+    
+        <p>
+          • Una vez entregado el paquete a la transportadora,
+          los tiempos de entrega y posibles retrasos dependen
+          directamente de esta.
+        </p>
+    
+      </div>
+    
+    
+      <!-- =======================================================
+           CAMBIOS Y DEVOLUCIONES
+           ======================================================= -->
+    
+      <div class="terms-block">
+    
+        <h3>
+          Cambios y devoluciones
+        </h3>
+    
+        <p>
+          • Por tratarse de productos de uso profesional y, en
+          algunos casos, de uso cosmético, no realizamos cambios
+          ni devoluciones por cambio de opinión, error en la
+          elección del producto o porque el producto ya no sea
+          requerido.
+        </p>
+    
+        <p>
+          • No se aceptan cambios ni devoluciones de productos
+          que hayan sido abiertos, destapados, manipulados o
+          utilizados.
+        </p>
+    
+        <p>
+          • Si recibes un producto con algún inconveniente, debes
+          comunicarlo dentro de las primeras 24 horas después de
+          recibir el pedido, enviando fotografías o videos como
+          evidencia.
+        </p>
+    
+        <p>
+          • Los reclamos realizados después de este plazo estarán
+          sujetos a revisión y no necesariamente podrán ser
+          aceptados.
+        </p>
+    
+        <p>
+          • En caso de que el producto llegue averiado, incompleto
+          o diferente al solicitado, revisaremos el caso y, si
+          corresponde, procederemos con el cambio o la solución
+          correspondiente.
+        </p>
+    
+        <p>
+          • Para cualquier reclamación, el producto debe
+          conservarse en las mismas condiciones en las que fue
+          recibido, incluyendo empaque, etiquetas y demás
+          elementos.
+        </p>
+    
+      </div>
+    
+    
+      <!-- =======================================================
+           ACEPTACIÓN
+           ======================================================= -->
+    
+      <div class="terms-acceptance">
+    
+        <p>
+          Al realizar tu compra, confirmas que has leído y
+          aceptado estas políticas.
+        </p>
+    
+        <p>
+          Nuestro objetivo es garantizar que cada pedido sea
+          preparado y enviado con el mayor cuidado posible.
+        </p>
+    
+      </div>
+    
+    </section>
+
+  </footer>
+
+
+
+  <!-- =========================================================
+       OVERLAY DEL CARRITO
+
+       Fondo que aparece detrás del carrito cuando este
+       se encuentra abierto.
+       ========================================================= -->
+
+  <div class="overlay" id="overlay">
+  </div>
+
+
+
+  <!-- =========================================================
+       CARRITO LATERAL
+       ========================================================= -->
+
+  <aside class="cart-panel" id="cart-panel">
+
+
+    <!-- =======================================================
+         ENCABEZADO DEL CARRITO
+         ======================================================= -->
+
+    <div class="cart-header">
+
+
+      <!-- INFORMACIÓN DEL CARRITO -->
+
+      <div>
+
+        <!-- Texto pequeño -->
+
+        <p class="eyebrow">
+          TU PEDIDO
+        </p>
+
+
+
+        <!-- Título -->
+
+        <h2>
+          Carrito
+        </h2>
+
+      </div>
+
+
+
+      <!-- BOTÓN CERRAR -->
+
+      <button class="close" id="close-cart">
+
+        ×
+
+      </button>
+
+    </div>
+
+
+
+    <!-- =======================================================
+         PRODUCTOS SELECCIONADOS
+
+         JavaScript colocará aquí los productos agregados
+         por el cliente.
+         ======================================================= -->
+
+    <div class="cart-items" id="cart-items">
+    </div>
+
+
+
+    <!-- =======================================================
+         PIE DEL CARRITO
+         ======================================================= -->
+
+    <div class="cart-footer">
+
+
+      <!-- TOTAL -->
+
+      <div class="total-row">
+
+        <span>
+          Total
+        </span>
+
+
+        <!-- El valor será actualizado mediante JavaScript -->
+
+        <strong id="cart-total">
+          $0
+        </strong>
+
+      </div>
+
+
+
+      <!-- =====================================================
+           BOTÓN PARA ENVIAR EL PEDIDO
+
+           Al hacer clic se abrirá WhatsApp con el detalle
+           del pedido.
+           ===================================================== -->
+
+      <button class="button primary full" id="checkout">
+
+        Confirmar pedido por WhatsApp
+
+      </button>
+
+
+
+      <!-- INFORMACIÓN -->
+
+      <!-- =====================================================
+           TÉRMINOS Y CONDICIONES
+      
+           El cliente debe aceptar las políticas antes
+           de confirmar el pedido.
+           ===================================================== -->
+      
+      <p class="small terms-text">
+        Al realizar tu compra, confirmas que has leído y aceptado
+        nuestros
+        <a href="#terminos">
+          Términos y condiciones
+        </a>.
+      </p>
+
+    </div>
+
+  </aside>
+
+
+
+  <!-- =========================================================
+       NOTIFICACIÓN
+
+       Aparece cuando el cliente agrega un producto
+       al carrito.
+       ========================================================= -->
+
+  <div class="toast" id="toast">
+
+    Producto agregado al carrito
+
+  </div>
+  
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
