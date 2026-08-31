@@ -1,0 +1,364 @@
+/* =========================================================
+   AV INSUMOS
+   CARRITO LATERAL
+   ========================================================= */
+
+
+/* =========================================================
+   FONDO OSCURO / OVERLAY
+   ========================================================= */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9;
+
+    visibility: hidden;
+    opacity: 0;
+
+    background: var(--color-overlay);
+
+    transition: opacity .25s ease, visibility .25s ease;
+}
+
+
+/* Mostrar overlay cuando el carrito está abierto */
+
+.cart-open .overlay {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/* =========================================================
+   PANEL DEL CARRITO
+   ========================================================= */
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+
+    width: min(430px, 100%);
+    height: 100vh;
+
+    padding: 1.6rem;
+
+    background: var(--color-blanco);
+
+    transform: translateX(105%);
+
+    transition: transform .3s ease;
+}
+
+
+/* Mostrar carrito */
+
+.cart-open .cart-panel {
+    transform: translateX(0);
+}
+
+
+/* =========================================================
+   ENCABEZADO DEL CARRITO
+   ========================================================= */
+
+.cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 1.2rem;
+
+    border-bottom: 1px solid var(--color-linea);
+}
+
+
+.cart-header h2 {
+    margin: 0;
+
+    font-size: 2rem;
+}
+
+
+/* =========================================================
+   BOTÓN CERRAR
+   ========================================================= */
+
+.close {
+    border: 0;
+
+    background: transparent;
+    color: var(--color-texto);
+
+    cursor: pointer;
+
+    font-size: 2.2rem;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   LISTA DE PRODUCTOS
+   ========================================================= */
+
+.cart-items {
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding: .7rem 0;
+}
+
+
+/* =========================================================
+   PRODUCTO INDIVIDUAL
+   ========================================================= */
+
+.cart-item {
+    display: grid;
+
+    grid-template-columns: 50px 1fr auto;
+
+    align-items: center;
+
+    gap: .7rem;
+
+    padding: 1rem 0;
+
+    border-bottom: 1px solid var(--color-linea);
+}
+
+
+/* =========================================================
+   IMAGEN DEL PRODUCTO
+   ========================================================= */
+
+.cart-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    padding: 4px;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    background: var(--color-fondo-suave);
+
+    flex-shrink: 0;
+}
+
+
+.cart-icon img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   CARRITO VACÍO
+   ========================================================= */
+
+.empty {
+    padding: 3rem 1rem;
+
+    color: var(--color-texto-suave);
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   INFORMACIÓN DEL PRODUCTO
+   ========================================================= */
+
+.cart-item h3,
+.cart-item p {
+    margin: 0 0 .25rem;
+}
+
+
+.cart-item h3 {
+    font: 700 .95rem Arial, sans-serif;
+}
+
+
+.cart-item p {
+    color: var(--color-texto-suave);
+
+    font-size: .8rem;
+}
+
+
+/* =========================================================
+   CONTROL DE CANTIDAD
+   ========================================================= */
+
+.quantity {
+    display: flex;
+    align-items: center;
+
+    gap: .5rem;
+
+    margin-top: .45rem;
+}
+
+
+.quantity button {
+    display: grid;
+    place-items: center;
+
+    width: 25px;
+    height: 25px;
+
+    padding: 0;
+
+    border: 1px solid var(--color-linea);
+    border-radius: 50%;
+
+    background: var(--color-blanco-puro);
+    color: var(--color-texto);
+
+    cursor: pointer;
+
+    font-size: .9rem;
+}
+
+
+.quantity button:hover {
+    background: var(--color-fondo-suave);
+}
+
+
+/* =========================================================
+   BOTÓN QUITAR
+   ========================================================= */
+
+.remove {
+    border: 0;
+
+    padding: .3rem;
+
+    background: transparent;
+    color: var(--color-peligro);
+
+    cursor: pointer;
+
+    font-size: .75rem;
+}
+
+
+.remove:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   PIE DEL CARRITO
+   ========================================================= */
+
+.cart-footer {
+    padding-top: 1.2rem;
+
+    border-top: 1px solid var(--color-linea);
+}
+
+
+/* =========================================================
+   TOTAL
+   ========================================================= */
+
+.total-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 1rem;
+
+    font-size: 1.15rem;
+}
+
+
+.total-row strong {
+    font-size: 1.2rem;
+}
+
+
+/* =========================================================
+   BOTÓN CONFIRMAR PEDIDO
+   ========================================================= */
+
+.full {
+    width: 100%;
+}
+
+
+/* =========================================================
+   TEXTO DE TÉRMINOS
+   ========================================================= */
+
+.terms-text {
+    margin: 1rem 0 0;
+
+    color: var(--color-texto-suave);
+
+    line-height: 1.5;
+}
+
+
+.terms-text a {
+    color: var(--color-principal);
+
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+.terms-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   NOTIFICACIÓN TOAST
+   ========================================================= */
+
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 25px;
+    z-index: 20;
+
+    padding: .8rem 1.1rem;
+
+    border-radius: 6px;
+
+    background: var(--color-texto);
+    color: var(--color-blanco);
+
+    font-size: .85rem;
+
+    transform: translate(-50%, 150px);
+
+    transition: transform .3s ease;
+}
+
+
+/* Mostrar notificación */
+
+.toast.show {
+    transform: translate(-50%, 0);
+}

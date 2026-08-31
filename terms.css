@@ -1,0 +1,98 @@
+/* =========================================================
+   AV INSUMOS
+   TÉRMINOS Y CONDICIONES
+   ========================================================= */
+
+
+/* =========================================================
+   SECCIÓN PRINCIPAL
+   ========================================================= */
+
+.terms-section {
+    padding: 5rem 10vw;
+
+    background: var(--color-blanco);
+}
+
+
+/* =========================================================
+   TÍTULO
+   ========================================================= */
+
+.terms-section h2 {
+    margin: 0 0 3rem;
+
+    font-size: clamp(2rem, 3vw, 3rem);
+}
+
+
+/* =========================================================
+   BLOQUES DE INFORMACIÓN
+   ========================================================= */
+
+.terms-block {
+    max-width: 900px;
+
+    margin-bottom: 2.5rem;
+
+    padding-bottom: 2rem;
+
+    border-bottom: 1px solid var(--color-linea);
+}
+
+
+/* =========================================================
+   TÍTULOS DE CADA BLOQUE
+   ========================================================= */
+
+.terms-block h3 {
+    margin: 0 0 1rem;
+
+    font-size: 1.45rem;
+}
+
+
+/* =========================================================
+   PÁRRAFOS
+   ========================================================= */
+
+.terms-block p {
+    margin: 0 0 .8rem;
+
+    color: var(--color-texto-suave);
+
+    font-size: .95rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   MENSAJE FINAL
+   ========================================================= */
+
+.terms-acceptance {
+    max-width: 900px;
+
+    margin-top: 1rem;
+
+    padding: 1.5rem;
+
+    border-radius: 8px;
+
+    background: var(--color-fondo-suave);
+}
+
+
+.terms-acceptance p {
+    margin: 0 0 .7rem;
+
+    color: var(--color-texto);
+
+    line-height: 1.6;
+}
+
+
+.terms-acceptance p:last-child {
+    margin-bottom: 0;
+}

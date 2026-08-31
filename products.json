@@ -5,8 +5,7 @@
     "category": "Depilación",
     "description": "Cera liposoluble de baja fusión, que se adhiere al vello y no a la piel, sin causar irritaciones.",
     "price": 90000,
-    "image": "imagenes/cera.png",
-    "color": "#f1e8d8"
+    "image": "imagenes/cera.png"
   },
   {
     "id": 2,
@@ -14,8 +13,7 @@
     "category": "Insumos",
     "description": "Palitos de naranjo ideales para aplicar y manipular cera depilatoria de forma precisa.",
     "price": 4000,
-    "image": "imagenes/palitos100.png",
-    "color": "#f1e8d7"
+    "image": "imagenes/palitos100.png"
   },
   {
     "id": 3,
@@ -23,7 +21,6 @@
     "category": "Insumos",
     "description": "Palitos de naranjo para uso profesional.",
     "price": 7500,
-    "image": "imagenes/palitos100.png",
-    "color": "#f1e8d8"
+    "image": "imagenes/palitos100.png"
   }
 ]
