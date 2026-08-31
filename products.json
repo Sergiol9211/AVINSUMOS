@@ -11,7 +11,7 @@
     "id": 2,
     "name": "Palitos de Naranjo x 50 unidades",
     "category": "Insumos",
-    "description": "Palitos de naranjo ideales para aplicar y manipular cera depilatoria de forma precisa.",
+    "description": "Palitos de naranjo.",
     "price": 4000,
     "image": "imagenes/palitos100.png"
   },
@@ -19,8 +19,280 @@
     "id": 3,
     "name": "Palitos de Naranjo x 100 unidades",
     "category": "Insumos",
-    "description": "Palitos de naranjo para uso profesional.",
+    "description": "Palitos de naranjo.",
     "price": 7500,
     "image": "imagenes/palitos100.png"
+  },
+  {
+    "id": 4,
+    "name": "Baja Lenguas x 50 unidades",
+    "category": "Insumos",
+    "description": "Baja lenguas para uso profesional.",
+    "price": 6000,
+    "image": "imagenes/bajalenguas.png"
+  },
+  {
+    "id": 5,
+    "name": "Aplicadores x 100 unidades",
+    "category": "Insumos",
+    "description": "Aplicadores para uso profesional.",
+    "price": 6500,
+    "image": "imagenes/aplicadores.png"
+  },
+  {
+    "id": 6,
+    "name": "Microcepillos x 50 unidades",
+    "category": "Cejas y Pestañas",
+    "description": "Microcepillos para uso profesional.",
+    "price": 5000,
+    "image": "imagenes/microcepillos.png"
+  },
+  {
+    "id": 7,
+    "name": "Mortero",
+    "category": "Insumos",
+    "description": "Mortero para preparación y mezcla de productos.",
+    "price": 3000,
+    "image": "imagenes/mortero.png"
+  },
+  {
+    "id": 8,
+    "name": "Cepillos para cejas y pestañas",
+    "category": "Cejas y Pestañas",
+    "description": "Cepillos para cejas y pestañas.",
+    "price": 3500,
+    "image": "imagenes/cepillo.png"
+  },
+  {
+    "id": 9,
+    "name": "Cinta transpore x 50 unidades",
+    "category": "Cejas y Pestañas",
+    "description": "Cinta transpore para uso profesional.",
+    "price": 2500,
+    "image": "imagenes/cinta.png"
+  },
+  {
+    "id": 10,
+    "name": "Aislante de párpado 4 mm",
+    "category": "Cejas y Pestañas",
+    "description": "Aislante de párpado de 4 mm.",
+    "price": 7000,
+    "image": "imagenes/aislante.png"
+  },
+  {
+    "id": 11,
+    "name": "Espejo probador corazón",
+    "category": "Accesorios",
+    "description": "Espejo probador en forma de corazón.",
+    "price": 20000,
+    "image": "imagenes/espejo-corazon.png"
+  },
+  {
+    "id": 12,
+    "name": "Espuma de limpieza Chantilly",
+    "category": "Limpieza",
+    "description": "Espuma de limpieza Chantilly.",
+    "price": 42000,
+    "image": "imagenes/espuma.png"
+  },
+  {
+    "id": 13,
+    "name": "Parches de hidrogel x 50 unidades",
+    "category": "Cejas y Pestañas",
+    "description": "Parches de hidrogel.",
+    "price": 20000,
+    "image": "imagenes/parches-hidrogel.png"
+  },
+  {
+    "id": 14,
+    "name": "Dispensador de líquidos 250 ml",
+    "category": "Insumos",
+    "description": "Dispensador de líquidos de 250 ml.",
+    "price": 8000,
+    "image": "imagenes/dispensador.png"
+  },
+  {
+    "id": 15,
+    "name": "Pinza Nagaraku lisa",
+    "category": "Cejas y Pestañas",
+    "description": "Pinza Nagaraku lisa de alta precisión.",
+    "price": 40000,
+    "image": "imagenes/pinza-nagaraku.png"
+  },
+  {
+    "id": 16,
+    "name": "Dúo brochas de alta definición",
+    "category": "Cejas",
+    "description": "Dúo de brochas de alta definición, diagonal grande y pequeña.",
+    "price": 20000,
+    "image": "imagenes/brochas.png"
+  },
+  {
+    "id": 17,
+    "name": "Tijeras de alta precisión",
+    "category": "Cejas y Pestañas",
+    "description": "Tijeras de alta precisión.",
+    "price": 40000,
+    "image": "imagenes/tijeras.png"
+  },
+  {
+    "id": 18,
+    "name": "Keratin Vitamin Neicha",
+    "category": "Lifting",
+    "description": "Keratin Vitamin Neicha.",
+    "price": 40000,
+    "image": "imagenes/keratin-vitamin.png"
+  },
+  {
+    "id": 19,
+    "name": "Regla calibrador digital",
+    "category": "Cejas",
+    "description": "Regla calibrador digital.",
+    "price": 40000,
+    "image": "imagenes/regla-digital.png"
+  },
+  {
+    "id": 20,
+    "name": "Botox Neicha",
+    "category": "Lifting",
+    "description": "Botox Neicha.",
+    "price": 35000,
+    "image": "imagenes/botox-neicha.png"
+  },
+  {
+    "id": 21,
+    "name": "Las Balm Neicha",
+    "category": "Lifting",
+    "description": "Las Balm Neicha.",
+    "price": 50000,
+    "image": "imagenes/las-balm.png"
+  },
+  {
+    "id": 22,
+    "name": "Tinte de pestañas coreano Neicha",
+    "category": "Pestañas",
+    "description": "Tinte de pestañas coreano Neicha.",
+    "price": 40000,
+    "image": "imagenes/tinte-neicha.png"
+  },
+  {
+    "id": 23,
+    "name": "Compensadores de lifting x 3 pares",
+    "category": "Lifting",
+    "description": "Compensadores de lifting.",
+    "price": 15000,
+    "image": "imagenes/compensadores.png"
+  },
+  {
+    "id": 24,
+    "name": "Bigudí flexible autoadhesivo x 3 pares",
+    "category": "Lifting",
+    "description": "Bigudí flexible autoadhesivo.",
+    "price": 35000,
+    "image": "imagenes/bigudi.png"
+  },
+  {
+    "id": 25,
+    "name": "Parches de silicona con diseños",
+    "category": "Lifting",
+    "description": "Parches de silicona con diseños.",
+    "price": 12000,
+    "image": "imagenes/parches-silicona.png"
+  },
+  {
+    "id": 26,
+    "name": "Kit Thuya lifting y laminado",
+    "category": "Lifting y Laminado",
+    "description": "Incluye gel permanente, neutralizante y crema regeneradora.",
+    "price": 290000,
+    "image": "imagenes/kit-thuya.png"
+  },
+  {
+    "id": 27,
+    "name": "Cepillo para laminado",
+    "category": "Laminado",
+    "description": "Cepillo para laminado.",
+    "price": 1800,
+    "image": "imagenes/cepillo-laminado.png"
+  },
+  {
+    "id": 28,
+    "name": "Lifting Balm",
+    "category": "Lifting",
+    "description": "Lifting Balm.",
+    "price": 63000,
+    "image": "imagenes/lifting-balm.png"
+  },
+  {
+    "id": 29,
+    "name": "Peine para lifting",
+    "category": "Lifting",
+    "description": "Peine para lifting.",
+    "price": 3000,
+    "image": "imagenes/peine-lifting.png"
+  },
+  {
+    "id": 30,
+    "name": "Removedor de henna Menella",
+    "category": "Henna",
+    "description": "Removedor de henna Menella.",
+    "price": 48000,
+    "image": "imagenes/removedor-henna.png"
+  },
+  {
+    "id": 31,
+    "name": "Henna Menella",
+    "category": "Henna",
+    "description": "Henna Menella. Disponible en castaño claro, castaño medio y castaño oscuro.",
+    "price": 70000,
+    "image": "imagenes/henna-menella.png"
+  },
+  {
+    "id": 32,
+    "name": "Limpiador de cejas siliconado",
+    "category": "Cejas",
+    "description": "Limpiador de cejas siliconado.",
+    "price": 6500,
+    "image": "imagenes/limpiador-cejas.png"
+  },
+  {
+    "id": 33,
+    "name": "Mezclador de pigmento",
+    "category": "Cejas",
+    "description": "Mezclador de pigmento.",
+    "price": 20000,
+    "image": "imagenes/mezclador-pigmento.png"
+  },
+  {
+    "id": 34,
+    "name": "Lapicero gel",
+    "category": "Cejas",
+    "description": "Lapicero gel.",
+    "price": 15000,
+    "image": "imagenes/lapicero-gel.png"
+  },
+  {
+    "id": 35,
+    "name": "Olla para cera",
+    "category": "Depilación",
+    "description": "Olla para cera.",
+    "price": 45000,
+    "image": "imagenes/olla-cera.png"
+  },
+  {
+    "id": 36,
+    "name": "Espejo",
+    "category": "Accesorios",
+    "description": "Espejo para uso profesional.",
+    "price": 20000,
+    "image": "imagenes/espejo.png"
+  },
+  {
+    "id": 37,
+    "name": "Rollo de banda lienzo x 50 metros",
+    "category": "Depilación",
+    "description": "Rollo de banda lienzo de 50 metros.",
+    "price": 30000,
+    "image": "imagenes/banda-lienzo.png"
   }
 ]
