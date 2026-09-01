@@ -360,127 +360,215 @@
 
 
 
+  ```html
   <!-- =========================================================
        CARRITO LATERAL
        ========================================================= -->
-
+  
   <aside class="cart-panel" id="cart-panel">
-
-
+  
+  
     <!-- =======================================================
          ENCABEZADO DEL CARRITO
          ======================================================= -->
-
+  
     <div class="cart-header">
-
-
-      <!-- INFORMACIÓN DEL CARRITO -->
-
+  
+      <!-- Información -->
+  
       <div>
-
-        <!-- Texto pequeño -->
-
+  
         <p class="eyebrow">
           TU PEDIDO
         </p>
-
-
-
-        <!-- Título -->
-
+  
         <h2>
           Carrito
         </h2>
-
+  
       </div>
-
-
-
-      <!-- BOTÓN CERRAR -->
-
-      <button class="close" id="close-cart">
-
+  
+  
+      <!-- Botón cerrar -->
+  
+      <button class="close" id="close-cart" aria-label="Cerrar carrito">
         ×
-
       </button>
-
+  
     </div>
-
-
-
+  
+  
+  
     <!-- =======================================================
          PRODUCTOS SELECCIONADOS
-
-         JavaScript colocará aquí los productos agregados
+         
+         JavaScript coloca aquí los productos agregados
          por el cliente.
          ======================================================= -->
-
+  
     <div class="cart-items" id="cart-items">
     </div>
-
-
-
+  
+  
+  
     <!-- =======================================================
          PIE DEL CARRITO
          ======================================================= -->
-
+  
     <div class="cart-footer">
+  
+  
+      <!-- =====================================================
+           DATOS DE ENVÍO
+           ===================================================== -->
+  
+      <div class="shipping-form">
+  
+        <p class="eyebrow">
+          DATOS DE ENVÍO
+        </p>
+  
+        <h3>
+          Información para entregar tu pedido
+        </h3>
+  
+  
+        <!-- Nombre -->
+  
+        <label for="customer-name">
+          Nombre completo
+        </label>
+  
+        <input type="text" id="customer-name" placeholder="Escribe tu nombre completo" autocomplete="name">
+  
+  
+        <!-- Número de identificación -->
+  
+        <label for="customer-id">
+          Número de identificación
+        </label>
+  
+        <input type="text" id="customer-id" placeholder="Número de identificación" inputmode="numeric">
 
-
-      <!-- TOTAL -->
-
+        <!-- Teléfono -->
+        
+        <label for="customer-phone">
+          Teléfono
+        </label>
+        
+        <input type="tel" id="customer-phone" placeholder="Número de teléfono" autocomplete="tel">
+        
+        
+        <!-- Ciudad -->
+        
+        <label for="customer-city">
+          Ciudad
+        </label>
+        
+        <input type="text" id="customer-city" 
+        placeholder="Ciudad de entrega" 
+        autocomplete="address-level2"
+        >
+        
+        <!-- Dirección -->
+        
+        <label for="customer-address">
+          Dirección de entrega
+        </label>
+        
+        <textarea id="customer-address" placeholder="Escribe la dirección completa de entrega" rows="3"></textarea>
+  
+  
+        <!-- =================================================
+             FORMA DE PAGO DEL ENVÍO
+             ================================================= -->
+  
+        <div class="shipping-payment">
+  
+          <p class="shipping-label">
+            ¿Cómo deseas manejar el pago del envío?
+          </p>
+  
+  
+          <!-- Opción 1 -->
+  
+          <label class="shipping-option">
+  
+            <input type="radio" name="shipping-payment" value="Incluido en el pago">
+  
+            <span>
+              Incluir el valor del envío en el pago
+            </span>
+  
+          </label>
+  
+  
+          <!-- Opción 2 -->
+  
+          <label class="shipping-option">
+  
+            <input type="radio" name="shipping-payment" value="Contraentrega">
+  
+            <span>
+              Pago del envío contraentrega
+            </span>
+  
+          </label>
+  
+        </div>
+  
+      </div>
+  
+  
+  
+      <!-- =====================================================
+           TOTAL DEL PEDIDO
+           ===================================================== -->
+  
       <div class="total-row">
-
+  
         <span>
           Total
         </span>
-
-
-        <!-- El valor será actualizado mediante JavaScript -->
-
+  
         <strong id="cart-total">
           $0
         </strong>
-
+  
       </div>
-
-
-
+  
+  
+  
       <!-- =====================================================
-           BOTÓN PARA ENVIAR EL PEDIDO
-
-           Al hacer clic se abrirá WhatsApp con el detalle
-           del pedido.
+           CONFIRMAR PEDIDO
            ===================================================== -->
-
+  
       <button class="button primary full" id="checkout">
-
         Confirmar pedido por WhatsApp
-
       </button>
-
-
-
-      <!-- INFORMACIÓN -->
-
+  
+  
+  
       <!-- =====================================================
            TÉRMINOS Y CONDICIONES
-      
-           El cliente debe aceptar las políticas antes
-           de confirmar el pedido.
            ===================================================== -->
-      
+  
       <p class="small terms-text">
-        Al realizar tu compra, confirmas que has leído y aceptado
-        nuestros
+  
+        Al realizar tu compra, confirmas que has leído y
+        aceptado nuestros
+  
         <a href="#terminos">
           Términos y condiciones
         </a>.
+  
       </p>
-
+  
+  
     </div>
-
+  
   </aside>
+  ```
 
 
 

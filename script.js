@@ -217,6 +217,8 @@ function renderCart() {
   }, 0);
 
 
+
+
   /* ---------------------------------------------------------
      Cantidad total de productos
      --------------------------------------------------------- */
@@ -339,6 +341,92 @@ function renderCart() {
   }).join('');
 }
 
+/* =========================================================
+10. DATOS DEL CLIENTE
+========================================================= */
+
+function getShippingData() {
+
+  const name = document
+    .getElementById('customer-name')
+    .value
+    .trim();
+
+  const identification = document
+    .getElementById('customer-id')
+    .value
+    .trim();
+
+  const phone = document
+    .getElementById('customer-phone')
+    .value
+    .trim();
+
+  const city = document
+    .getElementById('customer-city')
+    .value
+    .trim();
+
+  const address = document
+    .getElementById('customer-address')
+    .value
+    .trim();
+
+  const shippingPayment = document.querySelector(
+    'input[name="shipping-payment"]:checked'
+  );
+
+  return {
+    name,
+    identification,
+    phone,
+    city,
+    address,
+    shippingPayment: shippingPayment
+      ? shippingPayment.value
+      : ''
+  };
+}
+/* =========================================================
+11. VALIDAR DATOS DEL CLIENTE
+========================================================= */
+
+function validateShippingData(data) {
+
+  if (!data.name) {
+    showToast('Escribe tu nombre completo');
+    return false;
+  }
+
+  if (!data.identification) {
+    showToast('Escribe tu número de identificación');
+    return false;
+  }
+
+  if (!data.phone) {
+    showToast('Escribe tu número de teléfono');
+    return false;
+  }
+
+  if (!data.city) {
+    showToast('Escribe la ciudad de entrega');
+    return false;
+  }
+
+  if (!data.address) {
+    showToast('Escribe la dirección de entrega');
+    return false;
+  }
+
+  if (!data.shippingPayment) {
+    showToast('Selecciona cómo pagarás el envío');
+    return false;
+  }
+
+  return true;
+}
+
+
 
 /* =========================================================
    10. NOTIFICACIÓN
@@ -390,12 +478,14 @@ document.getElementById('overlay').onclick = closeCart;
 
 
 /* =========================================================
-   13. CONFIRMAR PEDIDO POR WHATSAPP
-   ========================================================= */
+12. CONFIRMAR PEDIDO POR WHATSAPP
+========================================================= */
 
 document.getElementById('checkout').onclick = () => {
 
-  /* No permitir pedido vacío */
+  /* ---------------------------------------------------------
+  Verificar que haya productos
+  --------------------------------------------------------- */
 
   if (!cart.length) {
 
@@ -408,8 +498,24 @@ document.getElementById('checkout').onclick = () => {
 
 
   /* ---------------------------------------------------------
-     Crear detalle del pedido
-     --------------------------------------------------------- */
+  Obtener datos del cliente
+  --------------------------------------------------------- */
+
+  const shippingData = getShippingData();
+
+
+  /* ---------------------------------------------------------
+  Validar datos del cliente
+  --------------------------------------------------------- */
+
+  if (!validateShippingData(shippingData)) {
+    return;
+  }
+
+
+  /* ---------------------------------------------------------
+  Crear detalle de productos
+  --------------------------------------------------------- */
 
   const detail = cart.map(item => {
 
@@ -425,8 +531,8 @@ document.getElementById('checkout').onclick = () => {
 
 
   /* ---------------------------------------------------------
-     Calcular total
-     --------------------------------------------------------- */
+  Calcular total
+  --------------------------------------------------------- */
 
   const total = cart.reduce((sum, item) => {
 
@@ -440,21 +546,35 @@ document.getElementById('checkout').onclick = () => {
 
 
   /* ---------------------------------------------------------
-     Mensaje de WhatsApp
-     --------------------------------------------------------- */
+  Crear mensaje de WhatsApp
+  --------------------------------------------------------- */
 
-  const text = `¡Hola! Quiero confirmar este pedido de AV Insumos:
+  const text = `¡Hola! Quiero confirmar este pedido de AV Insumos.
+
+PRODUCTOS
 
 ${detail}
 
-Total: ${money(total)}
+TOTAL PRODUCTOS: ${money(total)}
 
-Mi nombre es: `;
+DATOS DE ENTREGA
+
+Nombre: ${shippingData.name}
+Número de identificación: ${shippingData.identification}
+Teléfono: ${shippingData.phone}
+Ciudad: ${shippingData.city}
+Dirección: ${shippingData.address}
+
+PAGO DEL ENVÍO
+
+${shippingData.shippingPayment}
+
+Gracias. Quedo atento(a) a la confirmación del pedido.`;
 
 
   /* ---------------------------------------------------------
-     Abrir WhatsApp
-     --------------------------------------------------------- */
+  Abrir WhatsApp
+  --------------------------------------------------------- */
 
   const whatsappURL =
     `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;

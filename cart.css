@@ -18,11 +18,12 @@
 
     background: var(--color-overlay);
 
-    transition: opacity .25s ease, visibility .25s ease;
+    transition:
+        opacity .25s ease,
+        visibility .25s ease;
 }
 
-
-/* Mostrar overlay cuando el carrito está abierto */
+/* Mostrar overlay */
 
 .cart-open .overlay {
     visibility: visible;
@@ -55,7 +56,6 @@
     transition: transform .3s ease;
 }
 
-
 /* Mostrar carrito */
 
 .cart-open .cart-panel {
@@ -72,11 +72,12 @@
     align-items: center;
     justify-content: space-between;
 
+    flex-shrink: 0;
+
     padding-bottom: 1.2rem;
 
     border-bottom: 1px solid var(--color-linea);
 }
-
 
 .cart-header h2 {
     margin: 0;
@@ -109,6 +110,8 @@
 .cart-items {
     flex: 1;
 
+    min-height: 0;
+
     overflow-y: auto;
 
     padding: .7rem 0;
@@ -121,7 +124,6 @@
 
 .cart-item {
     display: grid;
-
     grid-template-columns: 50px 1fr auto;
 
     align-items: center;
@@ -157,7 +159,6 @@
     flex-shrink: 0;
 }
 
-
 .cart-icon img {
     display: block;
 
@@ -190,11 +191,9 @@
     margin: 0 0 .25rem;
 }
 
-
 .cart-item h3 {
     font: 700 .95rem Arial, sans-serif;
 }
-
 
 .cart-item p {
     color: var(--color-texto-suave);
@@ -216,7 +215,6 @@
     margin-top: .45rem;
 }
 
-
 .quantity button {
     display: grid;
     place-items: center;
@@ -236,7 +234,6 @@
 
     font-size: .9rem;
 }
-
 
 .quantity button:hover {
     background: var(--color-fondo-suave);
@@ -260,7 +257,6 @@
     font-size: .75rem;
 }
 
-
 .remove:hover {
     text-decoration: underline;
 }
@@ -271,6 +267,12 @@
    ========================================================= */
 
 .cart-footer {
+    flex-shrink: 0;
+
+    max-height: 55vh;
+
+    overflow-y: auto;
+
     padding-top: 1.2rem;
 
     border-top: 1px solid var(--color-linea);
@@ -290,7 +292,6 @@
 
     font-size: 1.15rem;
 }
-
 
 .total-row strong {
     font-size: 1.2rem;
@@ -318,14 +319,12 @@
     line-height: 1.5;
 }
 
-
 .terms-text a {
     color: var(--color-principal);
 
     font-weight: 700;
     text-decoration: none;
 }
-
 
 .terms-text a:hover {
     text-decoration: underline;
@@ -356,9 +355,236 @@
     transition: transform .3s ease;
 }
 
-
 /* Mostrar notificación */
 
 .toast.show {
     transform: translate(-50%, 0);
+}
+
+
+/* =========================================================
+   DATOS DE ENVÍO
+   ========================================================= */
+
+.shipping-form {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid var(--color-linea);
+}
+
+
+/* =========================================================
+   TÍTULO DEL FORMULARIO
+   ========================================================= */
+
+.shipping-form h3 {
+    margin: 0 0 1.25rem;
+
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   ETIQUETAS
+   ========================================================= */
+
+.shipping-form label {
+    display: block;
+
+    margin-bottom: .4rem;
+
+    color: var(--color-texto);
+
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   CAMPOS
+   ========================================================= */
+
+.shipping-form input[type="text"],
+.shipping-form input[type="tel"],
+.shipping-form input[type="number"],
+.shipping-form textarea {
+    width: 100%;
+
+    margin-bottom: 1rem;
+    padding: .8rem .85rem;
+
+    border: 1px solid var(--color-linea);
+    border-radius: 6px;
+
+    background: var(--color-blanco);
+    color: var(--color-texto);
+
+    font-family: inherit;
+    font-size: .88rem;
+
+    outline: none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.shipping-form textarea {
+    min-height: 80px;
+
+    resize: vertical;
+}
+
+
+/* =========================================================
+   EFECTO AL SELECCIONAR UN CAMPO
+   ========================================================= */
+
+.shipping-form input[type="text"]:focus,
+.shipping-form input[type="tel"]:focus,
+.shipping-form input[type="number"]:focus,
+.shipping-form textarea:focus {
+    border-color: var(--color-principal);
+
+    box-shadow:
+        0 0 0 2px rgba(200, 90, 54, .12);
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.shipping-form input::placeholder,
+.shipping-form textarea::placeholder {
+    color: var(--color-texto-suave);
+}
+
+
+/* =========================================================
+   FORMA DE PAGO DEL ENVÍO
+   ========================================================= */
+
+.shipping-payment {
+    margin-top: .4rem;
+}
+
+
+/* =========================================================
+   TEXTO DE PREGUNTA
+   ========================================================= */
+
+.shipping-label {
+    margin: 0 0 .7rem;
+
+    color: var(--color-texto);
+
+    font-size: .78rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   OPCIONES DE PAGO
+   ========================================================= */
+
+.shipping-option {
+    display: flex !important;
+    align-items: center;
+
+    gap: .7rem;
+
+    margin-bottom: .65rem;
+    padding: .75rem .8rem;
+
+    border: 1px solid var(--color-linea);
+    border-radius: 6px;
+
+    background: var(--color-blanco);
+
+    cursor: pointer;
+
+    font-size: .82rem !important;
+    font-weight: 500 !important;
+
+    transition:
+        border-color .2s ease,
+        background .2s ease;
+}
+
+
+/* =========================================================
+   RADIO
+   ========================================================= */
+
+.shipping-option input[type="radio"] {
+    width: 17px;
+    height: 17px;
+
+    margin: 0;
+
+    accent-color: var(--color-principal);
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   TEXTO DE LA OPCIÓN
+   ========================================================= */
+
+.shipping-option span {
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   OPCIÓN SELECCIONADA
+   ========================================================= */
+
+.shipping-option:has(input:checked) {
+    border-color: var(--color-principal);
+
+    background: var(--color-fondo);
+}
+
+
+/* =========================================================
+   AJUSTE PARA CELULAR
+   ========================================================= */
+
+@media (max-width: 460px) {
+
+    .cart-panel {
+        padding: 1.25rem;
+    }
+
+    .cart-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .cart-footer {
+        max-height: 60vh;
+    }
+
+    .shipping-form {
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+    }
+
+    .shipping-form h3 {
+        font-size: 1rem;
+    }
+
+    .shipping-option {
+        padding: .7rem;
+    }
+
 }
