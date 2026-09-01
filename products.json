@@ -1,9 +1,9 @@
 [
   {
     "id": 1,
-    "name": "Cera Dermatológica Zinco Perla White x 800 ml",
+    "name": "Cera Dermatológica White x 800 ml",
     "category": "Depilación",
-    "description": "Cera liposoluble de baja fusión, que se adhiere al vello y no a la piel, sin causar irritaciones.",
+    "description": "Cera liposoluble de baja fusión.",
     "price": 90000,
     "image": "imagenes/cera.png"
   },
@@ -29,7 +29,7 @@
     "category": "Insumos",
     "description": "Baja lenguas para uso profesional.",
     "price": 6000,
-    "image": "imagenes/bajalenguas.png"
+    "image": "imagenes/blengua.png"
   },
   {
     "id": 5,
@@ -93,7 +93,7 @@
     "category": "Limpieza",
     "description": "Espuma de limpieza Chantilly.",
     "price": 42000,
-    "image": "imagenes/espuma.png"
+    "image": "imagenes/espumas.png"
   },
   {
     "id": 13,
@@ -112,12 +112,20 @@
     "image": "imagenes/dispensador.png"
   },
   {
+    "id": 38,
+    "name": "Dispensador de líquidos 150 ml",
+    "category": "Insumos",
+    "description": "Dispensador de líquidos de 150 ml.",
+    "price": 6000,
+    "image": "imagenes/dispensador.png"
+  },
+  {
     "id": 15,
     "name": "Pinza Nagaraku lisa",
     "category": "Cejas y Pestañas",
     "description": "Pinza Nagaraku lisa de alta precisión.",
     "price": 40000,
-    "image": "imagenes/pinza-nagaraku.png"
+    "image": "imagenes/brochas.png"
   },
   {
     "id": 16,
@@ -125,7 +133,7 @@
     "category": "Cejas",
     "description": "Dúo de brochas de alta definición, diagonal grande y pequeña.",
     "price": 20000,
-    "image": "imagenes/brochas.png"
+    "image": "imagenes/pinza-nagaraku.png"
   },
   {
     "id": 17,
@@ -141,7 +149,7 @@
     "category": "Lifting",
     "description": "Keratin Vitamin Neicha.",
     "price": 40000,
-    "image": "imagenes/keratin-vitamin.png"
+    "image": "imagenes/regla-digital.png"
   },
   {
     "id": 19,
@@ -149,7 +157,7 @@
     "category": "Cejas",
     "description": "Regla calibrador digital.",
     "price": 40000,
-    "image": "imagenes/regla-digital.png"
+    "image": "imagenes/keratin-vitamin.png"
   },
   {
     "id": 20,

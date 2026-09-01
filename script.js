@@ -11,6 +11,8 @@
 // Número de WhatsApp de AV Insumos.
 // Código de país + número, sin +, espacios ni guiones.
 const WHATSAPP_NUMBER = '573135048789';
+// Valor fijo del envío cuando el cliente decide incluirlo en el pago.
+const SHIPPING_COST = 26000;
 
 
 /* =========================================================
@@ -204,8 +206,7 @@ function renderCart() {
      Calcular total
      --------------------------------------------------------- */
 
-  const total = cart.reduce((sum, item) => {
-
+  const productsTotal = cart.reduce((sum, item) => {
     const product = products.find(
       product => product.id === item.id
     );
@@ -215,6 +216,17 @@ function renderCart() {
       : sum;
 
   }, 0);
+
+  const shippingPayment = document.querySelector(
+    'input[name="shipping-payment"]:checked'
+  );
+
+  const shippingCost =
+    shippingPayment?.value === 'Incluido en el pago'
+      ? SHIPPING_COST
+      : 0;
+
+  const total = productsTotal + shippingCost;
 
 
 
@@ -476,6 +488,12 @@ document.getElementById('close-cart').onclick = closeCart;
 
 document.getElementById('overlay').onclick = closeCart;
 
+document.querySelectorAll(
+  'input[name="shipping-payment"]'
+).forEach(radio => {
+  radio.addEventListener('change', renderCart);
+});
+
 
 /* =========================================================
 12. CONFIRMAR PEDIDO POR WHATSAPP
@@ -531,10 +549,10 @@ document.getElementById('checkout').onclick = () => {
 
 
   /* ---------------------------------------------------------
-  Calcular total
-  --------------------------------------------------------- */
+Calcular total de productos
+--------------------------------------------------------- */
 
-  const total = cart.reduce((sum, item) => {
+  const productsTotal = cart.reduce((sum, item) => {
 
     const product = products.find(
       product => product.id === item.id
@@ -546,31 +564,60 @@ document.getElementById('checkout').onclick = () => {
 
 
   /* ---------------------------------------------------------
+  Calcular costo del envío
+  --------------------------------------------------------- */
+
+  const shippingCost =
+    shippingData.shippingPayment === 'Incluido en el pago'
+      ? SHIPPING_COST
+      : 0;
+
+
+  /* ---------------------------------------------------------
+  Total final
+  --------------------------------------------------------- */
+
+  const total = productsTotal + shippingCost;
+
+
+  /* ---------------------------------------------------------
   Crear mensaje de WhatsApp
   --------------------------------------------------------- */
 
-  const text = `¡Hola! Quiero confirmar este pedido de AV Insumos.
-
+const text = `¡Hola! Quiero confirmar este pedido de AV Insumos.
 PRODUCTOS
+${ detail }
 
-${detail}
+TOTAL PRODUCTOS: ${ money(productsTotal) }
+ENVÍO: ${
+shippingCost > 0
+? money(shippingCost)
+: 'Pago contraentrega'
+}
 
-TOTAL PRODUCTOS: ${money(total)}
+TOTAL A PAGAR: ${ money(total) }
 
 DATOS DE ENTREGA
-
-Nombre: ${shippingData.name}
-Número de identificación: ${shippingData.identification}
-Teléfono: ${shippingData.phone}
-Ciudad: ${shippingData.city}
-Dirección: ${shippingData.address}
+Nombre: ${ shippingData.name }
+Número de identificación: ${ shippingData.identification }
+Teléfono: ${ shippingData.phone }
+Ciudad: ${ shippingData.city }
+Dirección: ${ shippingData.address }
 
 PAGO DEL ENVÍO
-
-${shippingData.shippingPayment}
-
-Gracias. Quedo atento(a) a la confirmación del pedido.`;
-
+${ shippingData.shippingPayment }
+━━━━━━━━━━━━━━━━━━━━
+MEDIOS DE PAGO — AV STUDIO
+Bancolombia — Cuenta de ahorros
+28522060609
+Nequi
+3135048789
+Llave
+@3135048789
+━━━━━━━━━━━━━━━━━━━━
+IMPORTANTE
+Realiza el pago únicamente después de que confirmemos la disponibilidad de todos los productos de tu pedido.
+Una vez confirmado el stock, te indicaremos cuándo puedes realizar el pago.`;
 
   /* ---------------------------------------------------------
   Abrir WhatsApp
