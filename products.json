@@ -302,5 +302,13 @@
     "description": "Rollo de banda lienzo de 50 metros.",
     "price": 30000,
     "image": "imagenes/banda-lienzo.png"
+  },
+  {
+    "id": 37,
+    "name": "Gel de aloe vera",
+    "category": "Depilación",
+    "description": "Con este gel le brindarás múltiples beneficios a tu rostro.",
+    "price": 18000,
+    "image": "imagenes/gelaloe.png"
   }
 ]
