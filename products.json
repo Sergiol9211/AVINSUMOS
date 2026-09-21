@@ -112,14 +112,6 @@
     "image": "imagenes/dispensador.png"
   },
   {
-    "id": 38,
-    "name": "Dispensador de líquidos 150 ml",
-    "category": "Insumos",
-    "description": "Dispensador de líquidos de 150 ml.",
-    "price": 6000,
-    "image": "imagenes/dispensador.png"
-  },
-  {
     "id": 15,
     "name": "Pinza Nagaraku lisa",
     "category": "Cejas y Pestañas",
@@ -304,11 +296,19 @@
     "image": "imagenes/banda-lienzo.png"
   },
   {
-    "id": 37,
+    "id": 38,
     "name": "Gel de aloe vera",
     "category": "Depilación",
     "description": "Con este gel le brindarás múltiples beneficios a tu rostro.",
     "price": 18000,
     "image": "imagenes/gelaloe.png"
+  },
+  {
+    "id": 39,
+    "name": "Dispensador de líquidos 150 ml",
+    "category": "Insumos",
+    "description": "Dispensador de líquidos de 150 ml.",
+    "price": 6000,
+    "image": "imagenes/dispensador.png"
   }
 ]
